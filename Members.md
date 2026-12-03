@@ -14,11 +14,11 @@ This file records the workshop accounts allocated to **YETI Startup 06**. Keep t
 
 ## Account Information
 
-- **Security group:** \
+- **Security group:** `SG-YETI-Startup-06`
 - **Department:** YETI
 - **Company name:** YETI Startup 06
-- **Usage location:** Germany ()
-- **Preferred language:** English ()
+- **Usage location:** Germany (`DE`)
+- **Preferred language:** English (`en`)
 - **Microsoft 365 licence:** None
 - **Entra administrator roles:** None
 - **Sign-in guide:** [Login.md](Login.md)
@@ -28,6 +28,6 @@ This file records the workshop accounts allocated to **YETI Startup 06**. Keep t
 1. Open this file in GitHub.
 2. Select **Edit this file**.
 3. Replace **To be assigned** with the student's name in the matching row.
-4. Commit the edit directly to  only when the workshop instructor has approved the allocation.
+4. Commit the edit directly to `main` only when the workshop instructor has approved the allocation.
 
 Use student names only as required for workshop coordination and follow your institution's privacy rules.
