@@ -48,3 +48,9 @@ Publish a functional Progressive Web App on Microsoft Azure and demonstrate its 
 ## Three-Tier Architecture
 
 
+```mermaid
+flowchart LR
+    User[Users] -->|HTTPS| Frontend[Frontend Tier: PWA / NGINX]
+    Frontend -->|Internal API| Backend[Backend Tier: REST API]
+    Backend -->|Internal database| Database[Database Tier: PostgreSQL]
+```
